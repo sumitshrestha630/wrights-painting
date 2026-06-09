@@ -1,0 +1,183 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  --brand-green:        #7FD75B;
+  --brand-green-bright: #92E670;
+  --brand-green-deep:   #5BB13C;
+  --brand-green-soft:   #DFF5D2;
+
+  --brand-slate:        #2D404E;
+  --brand-slate-deep:   #1E2D38;
+  --brand-slate-ink:    #0F1A22;
+  --brand-slate-mute:   #4A5D6B;
+
+  --n-0:   #FFFFFF;
+  --n-50:  #F7F8F8;
+  --n-100: #ECEFF1;
+  --n-200: #DCE2E6;
+  --n-300: #C2CBD1;
+  --n-400: #95A2AB;
+  --n-500: #6C7A84;
+  --n-600: #4D5A64;
+  --n-700: #354450;
+  --n-800: #22313C;
+  --n-900: #11191F;
+
+  --bg:           var(--n-0);
+  --bg-elevated:  var(--n-50);
+  --bg-sunken:    var(--n-100);
+  --bg-inverse:   var(--brand-slate);
+
+  --fg-1:         var(--brand-slate-ink);
+  --fg-2:         var(--n-600);
+  --fg-3:         var(--n-500);
+  --fg-disabled:  var(--n-400);
+  --fg-on-brand:  var(--brand-slate);
+  --fg-on-dark:   var(--n-0);
+
+  --border:       var(--n-200);
+  --border-strong:var(--n-300);
+  --border-dark:  var(--brand-slate-mute);
+
+  --accent:       var(--brand-green);
+  --accent-fg:    var(--brand-slate-ink);
+
+  --success: #4FA836;
+  --warning: #E89B2B;
+  --danger:  #C24230;
+  --info:    #3E7CC2;
+
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  24px;
+  --space-6:  32px;
+  --space-7:  48px;
+  --space-8:  64px;
+  --space-9:  96px;
+  --space-10: 128px;
+
+  --r-xs: 2px;
+  --r-sm: 4px;
+  --r-md: 6px;
+  --r-lg: 10px;
+  --r-xl: 16px;
+  --r-pill: 999px;
+
+  --shadow-sm:    0 1px 2px rgba(15,26,34,0.08);
+  --shadow-md:    0 4px 12px rgba(15,26,34,0.10), 0 1px 2px rgba(15,26,34,0.06);
+  --shadow-lg:    0 16px 40px rgba(15,26,34,0.14), 0 2px 6px rgba(15,26,34,0.06);
+  --shadow-inset: inset 0 1px 0 rgba(255,255,255,0.06);
+  --shadow-stamp:       4px 4px 0 var(--brand-slate-ink);
+  --shadow-stamp-green: 4px 4px 0 var(--brand-green-deep);
+
+  --font-display: "Barlow Condensed", "Oswald", "Arial Narrow", sans-serif;
+  --font-body:    "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --t-display-xl: 96px;
+  --t-display-lg: 72px;
+  --t-display-md: 56px;
+  --t-display-sm: 40px;
+  --t-h1:         44px;
+  --t-h2:         32px;
+  --t-h3:         24px;
+  --t-h4:         20px;
+  --t-body-lg:    18px;
+  --t-body:       16px;
+  --t-body-sm:    14px;
+  --t-caption:    12px;
+  --t-eyebrow:    13px;
+
+  --lh-tight: 1.05;
+  --lh-snug:  1.20;
+  --lh-body:  1.55;
+  --lh-loose: 1.70;
+
+  --tracking-tight: -0.01em;
+  --tracking-flat:   0em;
+  --tracking-wide:   0.04em;
+  --tracking-stamp:  0.12em;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size:   var(--t-body);
+  line-height: var(--lh-body);
+  color:       var(--fg-1);
+  background:  var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+.display-xl, .display-lg, .display-md, .display-sm,
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-flat);
+  line-height: var(--lh-tight);
+  color: var(--fg-1);
+  margin: 0;
+}
+
+.display-xl { font-size: var(--t-display-xl); font-weight: 900; }
+.display-lg { font-size: var(--t-display-lg); font-weight: 900; }
+.display-md { font-size: var(--t-display-md); font-weight: 800; }
+.display-sm { font-size: var(--t-display-sm); font-weight: 800; }
+
+h1 { font-size: var(--t-h1); }
+h2 { font-size: var(--t-h2); }
+h3 { font-size: var(--t-h3); line-height: var(--lh-snug); }
+h4 { font-size: var(--t-h4); line-height: var(--lh-snug); letter-spacing: var(--tracking-wide); }
+
+.eyebrow {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--t-eyebrow);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-stamp);
+  color: var(--brand-green-deep);
+}
+
+.lede {
+  font-family: var(--font-body);
+  font-size: var(--t-body-lg);
+  line-height: var(--lh-body);
+  color: var(--fg-2);
+  font-weight: 400;
+}
+
+p { margin: 0 0 1em; }
+
+.meta, small {
+  font-size: var(--t-caption);
+  color: var(--fg-3);
+  letter-spacing: var(--tracking-wide);
+}
+
+code, pre, .mono {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+a {
+  color: var(--brand-green-deep);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+}
+a:hover { color: var(--brand-slate-ink); }
+
+.stamp {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: var(--tracking-stamp);
+  text-transform: uppercase;
+  padding: 4px 10px;
+  background: var(--brand-green);
+  color: var(--fg-on-brand);
+  border-radius: var(--r-sm);
+}
